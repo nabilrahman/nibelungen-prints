@@ -42,7 +42,7 @@ const ICONOGRAPHY: { h: string; t: string }[] = [
     { h: "Tarnkappe", t: "Siegfried’s cloak of invisibility, won from the dwarf Alberich. Wearing it, he secretly helped Gunther win Brünhild." },
     { h: "Balmung", t: "Siegfried’s sword. After his death Hagen carried it, and at the end Kriemhild took it from him and beheaded him with it." },
     { h: "Nibelung treasure", t: "The hoard Siegfried won from the Nibelung kings. Twelve wagons, going three times a day for four days and nights, were needed to carry it from its mountain." },
-    { h: "The Rhine", t: "Worms on the Rhine was the Burgundian royal seat. The treasure was sunk in the river there and never found." },
+    { h: "The Rhine", t: "Worms on the Rhine was the Burgundian royal seat. Hagen sank the treasure in the river at Lochheim, and it was never found." },
     { h: "Fiddle", t: "Volker’s fiedel, played with a bow. The poem calls him a fiddler who fought as well as he played." },
     { h: "Etzel’s hall", t: "Etzel is the poem’s name for Attila the Hun. The Burgundians’ last stand in his burning hall ends the epic." },
     { h: "Rüdiger’s shield", t: "A gift given on the day of battle, between men about to fight. It is the poem’s clearest picture of loyalty torn in two." },
